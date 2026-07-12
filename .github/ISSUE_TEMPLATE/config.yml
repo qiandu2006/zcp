@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability / 安全漏洞
+    url: ../../SECURITY.md
+    about: Do not disclose exploitable details in a public issue. / 请勿在公开 issue 中披露可利用细节。
+  - name: Usage support / 使用支持
+    url: ../../SUPPORT.md
+    about: Read the support policy before opening an issue. / 创建 issue 前请阅读支持策略。
